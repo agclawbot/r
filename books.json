@@ -170,6 +170,30 @@
     "is_new": false
   },
   {
+    "topic_id": "1354838",
+    "forum_id": 176,
+    "section": "VINYLS / TRACKS -> SCENE RELEASE",
+    "author": "[29-11-26][WS] TMH-Live_in_Prague_2023-WEB-2026-CT_INT",
+    "topic_url": "https://www.corebay.co/29-11-26WS-TMH-Live-in-Prague-2023-WEB-2026-CT-INT-t1354838",
+    "title": "[29-11-26][WS] TMH-Live_in_Prague_2023-WEB-2026-CT_INT",
+    "description": "",
+    "genre": "",
+    "post_date": "2026-11-29 00:44",
+    "image_url": "",
+    "preview_url": "",
+    "tracklist": "",
+    "download_urls": [
+      "https://webshare.cz/#/file/QE1Klpnb0w"
+    ],
+    "password": "neuvedeno",
+    "problems": "žádné",
+    "reply_problems": "",
+    "phase2_pending": false,
+    "_pid": null,
+    "forum": "corebay.co",
+    "is_new": true
+  },
+  {
     "author": "Petr Brožovský",
     "topic_url": "https://war-forum.net/index.php?topic=1727204.0",
     "title": "Tanec papírových draků #4 - Život není Lucifér",
@@ -3391,6 +3415,30 @@
     "forum": "war-forum.net",
     "section": "Music / Mluvené slovo",
     "is_new": false
+  },
+  {
+    "topic_id": "1341324",
+    "forum_id": 176,
+    "section": "VINYLS / TRACKS -> SCENE RELEASE",
+    "author": "[17-09-26][WS] Emel-In_the_Air_Tonight-(KK07)-VINYL-FLAC-2026-CT",
+    "topic_url": "https://www.corebay.co/17-09-26WS-Emel-In-the-Air-Tonight-KK07-VINYL-FLAC-2026-CT-t1341324",
+    "title": "[17-09-26][WS] Emel-In_the_Air_Tonight-(KK07)-VINYL-FLAC-2026-CT",
+    "description": "",
+    "genre": "",
+    "post_date": "2026-11-23 16:48",
+    "image_url": "",
+    "preview_url": "",
+    "tracklist": "",
+    "download_urls": [
+      "https://webshare.cz/#/file/hZUXwPpBIS"
+    ],
+    "password": "neuvedeno",
+    "problems": "žádné",
+    "reply_problems": "",
+    "phase2_pending": false,
+    "_pid": null,
+    "forum": "corebay.co",
+    "is_new": true
   },
   {
     "topic_id": "1331581",
